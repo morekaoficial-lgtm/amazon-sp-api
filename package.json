@@ -1,0 +1,13 @@
+{
+  "name": "amazon-sp-api",
+  "version": "1.0.0",
+  "description": "Base de la integración Amazon Selling Partner API (SP-API) de Moreka: intercambio LWA y endpoint de prueba. Las credenciales viven en el .env del servidor, nunca en el repo.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "private": true
+}
